@@ -1,0 +1,1 @@
+Example of a Huffman Tree implemented in code
